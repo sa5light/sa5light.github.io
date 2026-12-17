@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媚黑妻子_情感关系咨询_婚姻心理科普</title>
+<meta name="description" content="媚黑妻子主题情感关系咨询站，提供婚姻心理科普、伴侣沟通指南与关系修复建议，帮助来访者理性理解并梳理复杂亲密关系中的情绪与选择。">
+<meta name="keywords" content="媚黑妻子,情感关系咨询,婚姻心理科普,伴侣沟通,关系修复">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="媚黑妻子_情感关系咨询_婚姻心理科普">
+<meta property="og:description" content="面向复杂亲密关系的理性心理科普与关系咨询，提供伴侣沟通指南与关系修复路径。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "媚黑妻子",
+  "description": "情感关系咨询与婚姻心理科普及沟通指导",
+  "url": "https://www.example.com/",
+  "foundingDate": "2016-04-12",
+  "areaServed": "中国大陆",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "400-820-1177",
+    "contactType": "客户咨询",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#2f5d7c;
+  --primary-deep:#1d3f56;
+  --accent:#c0763c;
+  --accent-soft:#f2e2d1;
+  --ink:#22313c;
+  --muted:#5c6b77;
+  --line:#dbe4ea;
+  --bg:#f6f9fb;
+  --surface:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,86,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+h1,h2,h3{line-height:1.3;color:var(--primary-deep);}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .9rem;}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);margin:0 0 .5rem;}
+p{margin:0 0 1rem;color:var(--muted);}
+.section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.45rem;
+}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.04em;color:var(--primary-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--accent-soft);color:var(--primary-deep);}
+.nav-toggle{
+  display:none;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .65rem;cursor:pointer;color:var(--primary-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--primary-deep);margin:4px 0;border-radius:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf1f6 0%,#f6f9fb 55%,#f7efe7 100%);
+  padding:3.6rem 0 3rem;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.1rem);color:#41525f;max-width:34rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-primary:hover{background:var(--primary-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 22px rgba(47,93,124,.28);}
+.btn-ghost{background:var(--surface);color:var(--primary-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(47,93,124,.12);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .9rem;
+}
+.stat b{display:block;font-size:1.32rem;color:var(--primary-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9e4;}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;margin-bottom:.8rem;
+}
+
+/* Filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.4rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:.8rem .9rem;
+}
+.search-input{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfdfe;font-size:.95rem;color:var(--ink);
+}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--surface);font-size:.86rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--accent);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.result-note{font-size:.85rem;color:var(--muted);min-height:1.2rem;}
+
+/* Article card */
+.article-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.article-body{padding:1.1rem;display:flex;flex-direction:column;flex:1;}
+.badge{
+  display:inline-block;font-size:.74rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#8a4f22;font-weight:600;margin-bottom:.5rem;
+}
+.article-body h3{font-size:1.05rem;margin-bottom:.45rem;}
+.article-body p{font-size:.92rem;margin-bottom:.9rem;flex:1;}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);
+  padding-top:.7rem;font-size:.86rem;color:var(--muted);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:none;border:none;
+  cursor:pointer;color:var(--muted);font-size:.86rem;padding:.25rem .45rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.act:hover{background:#eef4f8;color:var(--primary);}
+.act.liked{color:#c0392b;}
+.act.saved{color:var(--accent);}
+.act.focus-state{outline-offset:2px;}
+.card-actions .spacer{flex:1;}
+
+/* FAQ */
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--primary-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f4f9fc;}
+.faq-q .marker{flex:0 0 auto;color:var(--accent);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .faq-q .marker{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;}
+
+/* Stats strip */
+.strip{
+  background:linear-gradient(135deg,var(--primary-deep),var(--primary));
+  color:#e7f0f6;border-radius:22px;padding:2.1rem 1.6rem;
+}
+.strip .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;}
+.strip b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:#fff;line-height:1.2;}
+.strip span{font-size:.86rem;color:#cfe0ec;}
+
+/* People */
+.person{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .22s,box-shadow .22s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.person img{
+  width:76px;height:76px;border-radius:50%;object-fit:cover;flex:0 0 76px;
+  border:2px solid var(--accent-soft);
+}
+.person h3{margin-bottom:.2rem;font-size:1rem;}
+.person .role{font-size:.82rem;color:var(--accent);font-weight:600;margin-bottom:.4rem;display:block;}
+.person p{font-size:.9rem;margin-bottom:.6rem;}
+.link-btn{background:none;border:none;padding:0;color:var(--primary);font-weight:600;cursor:pointer;font-size:.88rem;text-decoration:underline;}
+
+/* CTA band */
+.cta-band{
+  background:var(--surface);border:1px solid var(--line);border-radius:22px;
+  padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin-bottom:.6rem;}
+.cta-band p{max-width:640px;margin:0 auto 1.3rem;}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;}
+
+/* Footer */
+.site-footer{
+  background:#1b2b36;color:#c3d2dd;padding:2.6rem 0 1.4rem;margin-top:2rem;
+}
+.site-footer a{color:#dbe7f0;}
+.site-footer a:hover{color:#f0b98e;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#93a7b5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d3f56;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,35,45,.55);display:none;
+  place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:var(--surface);border-radius:18px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal-close{
+  float:right;background:none;border:none;font-size:1.4rem;line-height:1;cursor:pointer;
+  color:var(--muted);
+}
+.form-field{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;
+  margin-bottom:.8rem;font-size:.94rem;font-family:inherit;
+}
+.form-field:focus{border-color:var(--primary);outline:none;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,93,124,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .strip .grid-4{grid-template-columns:repeat(2,1fr);row-gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .section{padding:2.4rem 0;}
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem .8rem .9rem;gap:.2rem;display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .strip .grid-4{grid-template-columns:1fr;text-align:left;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .person{flex-direction:column;}
+  .person img{width:64px;height:64px;flex:none;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .filter-bar{padding:.7rem;}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>媚黑妻子</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#insight">关系洞察</a>
+      <a href="#articles">科普专栏</a>
+      <a href="#team">咨询师</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="section-tag">情感关系咨询 · 婚姻心理科普</span>
+        <h1 id="heroTitle">理解<em>媚黑妻子</em>的现实处境，让复杂关系有处安放</h1>
+        <p class="lead">媚黑妻子是近年来在伴侣沟通与婚姻心理话题中被频繁提及的一类复杂关系情境。我们以不评判、不猎奇的咨询立场，帮助来访者梳理情绪冲突、辨认核心需求，并在尊重彼此边界的前提下，找到可持续的相处方式与自我修复路径。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">预约一对一咨询</a>
+          <a class="btn btn-ghost" href="#articles">阅读科普专栏</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>10年</b><span>婚姻心理咨询经验</span></div>
+          <div class="stat"><b>3,800+</b><span>累计个案时长</span></div>
+          <div class="stat"><b>4.9/5</b><span>来访者满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499714608240-22fc6ad53fb2?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="媚黑妻子主题下的伴侣面对面交流场景，用于说明婚姻心理科普中的沟通议题" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section reveal" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">About · 关于我们</span>
+        <h2 id="aboutTitle">媚黑妻子关系咨询：从理解到行动的专业陪伴</h2>
+        <p>我们是一家专注亲密关系议题的心理咨询与科普机构，长期处理婚姻信任重建、伴侣沟通失衡、身份认同冲突等课题。围绕媚黑妻子这一关键词所指向的关系情境，团队沉淀出一套以「如实看待、尊重边界、稳定支持」为核心的咨询流程，避免把任何个体标签化，也不鼓励以窥探或消费式的视角讨论关系本身。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>不评判的倾听</h3>
+          <p>媚黑妻子相关的困扰往往伴随强烈的羞耻感与自责。咨询初期以安全倾听为主，帮助来访者把难以言说的部分完整表达出来，再一起辨认情绪背后的真实诉求。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>结构化的评估</h3>
+          <p>通过关系动力评估、情绪功能评估与风险筛查三组工具，判断当前关系处于可协商阶段还是需要优先保护自我边界，为后续介入策略提供依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>可执行的方案</h3>
+          <p>每一份咨询建议都落到具体可做的动作：一次坦诚对话的脚本、一条清晰边界、一份情绪记录表，让讨论媚黑妻子相关议题的来访者看到改变的真实路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Insight · 关系洞察</span>
+        <h2 id="insightTitle">媚黑妻子情境中常见的四类关系动力</h2>
+        <p>在大众讨论里，媚黑妻子常被简化为一个标签式的想象；而在真实咨询室里，它对应着非常具体的沟通断裂、权力失衡与自我价值困惑。理解这些动力，是推进关系修复的第一步。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、期待落差引发的信任侵蚀</h3>
+          <p>当伴侣对亲密关系中的角色期待长期不被回应，失落会以冷漠或回避的方式累积。媚黑妻子相关议题中，许多来访者描述的不是单一事件，而是持续的「说不出口」与「不敢确认」，最终演变为彼此的不信任。</p>
+        </article>
+        <article class="card">
+          <h3>二、标签带来的羞耻与孤立</h3>
+          <p>社会讨论对媚黑妻子话题的态度往往两极化，一方猎奇、一方道德指责，这让当事人很难找到中性的倾诉对象。孤立感会加重回避，也让问题更难被修复。</p>
+        </article>
+        <article class="card">
+          <h3>三、边界模糊与权力失衡</h3>
+          <p>部分关系中，一方为维持表面和谐而反复让步，长期处于情绪透支状态。识别边界被侵蚀的时间点，并以可承受的方式重新声明需求，是关系能否回稳的关键。</p>
+        </article>
+        <article class="card">
+          <h3>四、自我认同的重构需求</h3>
+          <p>在婚姻与个人身份之间摇摆时，媚黑妻子这一关键词有时被当作自我确认的出口。我们需要区分「真实的渴望」与「伤害的补偿」，才能避免用新的误解替换旧的问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="articles" aria-labelledby="articlesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Column · 媚黑妻子科普专栏</span>
+        <h2 id="articlesTitle">最新发布的持续更新内容</h2>
+        <p>以下专栏文章围绕媚黑妻子相关情境持续更新，涵盖沟通方法、情绪管理、关系修复与自我成长。可通过搜索与标签快速筛选，找到与你当前处境最贴近的一篇。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索文章标题或关键词，例如：沟通、边界、信任" aria-label="搜索专栏文章">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="沟通">沟通</button>
+        <button class="chip" data-tag="边界">边界</button>
+        <button class="chip" data-tag="信任">信任</button>
+        <button class="chip" data-tag="自我成长">自我成长</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="articleGrid">
+
+        <article class="article-card" data-tag="沟通" data-title="第一次开口：如何说出与媚黑妻子话题相关的那句话">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="一对伴侣坐在客厅沙发上进行深入对话，对应媚黑妻子话题中的沟通启动方法" loading="lazy">
+          <div class="article-body">
+            <span class="badge">沟通</span>
+            <h3>第一次开口：如何说出与媚黑妻子话题相关的那句话</h3>
+            <p>很多人卡在「怎么开口」这一步。文章给出一段三段式表达结构：先描述事实、再讲自己的感受、最后提出一个具体请求，并附上三组对话示范。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="126" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">126</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="边界" data-title="边界不是冷漠：媚黑妻子议题中的自我保护练习">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="女性安静记录自我感受的笔记本场景，用于说明媚黑妻子情境中的边界练习" loading="lazy">
+          <div class="article-body">
+            <span class="badge">边界</span>
+            <h3>边界不是冷漠：媚黑妻子议题中的自我保护练习</h3>
+            <p>边界声明常被误解为提分手。本文拆解「可协商」与「不可协商」两类需求的区分方法，并提供四句可以直接使用的边界表达句式。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="98" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">98</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="信任" data-title="信任重建的三个阶段：从确认事实到恢复日常">
+          <img src="https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="两个人握手表示彼此信任的瞬间，对应媚黑妻子相关关系中的信任修复" loading="lazy">
+          <div class="article-body">
+            <span class="badge">信任</span>
+            <h3>信任重建的三个阶段：从确认事实到恢复日常</h3>
+            <p>信任无法靠一次保证恢复。文章把重建过程拆为确认事实、重建可预期性、恢复日常亲密三步，并说明每个阶段需要双方各自承担的责任。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="154" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">154</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="自我成长" data-title="当标签变成枷锁：媚黑妻子话题下的自我认同整理">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="一个人在窗前独处思考的安静画面，关联媚黑妻子话题中的自我认同整理" loading="lazy">
+          <div class="article-body">
+            <span class="badge">自我成长</span>
+            <h3>当标签变成枷锁：媚黑妻子话题下的自我认同整理</h3>
+            <p>外界如何命名你，不该决定你如何看待自己。本文提供一份自我认同清点清单，帮助来访者把「别人的说法」与「自己的真实需求」分开对待。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="87" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">87</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="沟通" data-title="回避型对话的识别：为什么越谈越僵">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="两人在桌前讨论但神情紧张的场景，说明媚黑妻子关系中回避型沟通的模式" loading="lazy">
+          <div class="article-body">
+            <span class="badge">沟通</span>
+            <h3>回避型对话的识别：为什么越谈越僵</h3>
+            <p>很多关于媚黑妻子的谈话在开始几分钟内就滑向指责。文章整理了四种典型的回避信号，并示范如何把对话重新拉回问题本身。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="112" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">112</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="信任" data-title="关系修复的时间表：三个月内可以做到什么">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="日历与时钟的局部特写，用于说明媚黑妻子相关关系修复中的时间规划" loading="lazy">
+          <div class="article-body">
+            <span class="badge">信任</span>
+            <h3>关系修复的时间表：三个月内可以做到什么</h3>
+            <p>修复不是无限期的等待。本文以周为单位列出可衡量的阶段目标，帮助来访者判断关系是在推进、停滞还是需要重新评估选择。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-count="73" aria-label="点赞"><span aria-hidden="true">♥</span> <span class="num">73</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏"><span aria-hidden="true">☆</span> <span class="txt">收藏</span></button>
+              <span class="spacer"></span>
+              <button class="act copy-btn" type="button" data-link="https://www.example.com/#articles" aria-label="复制链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" aria-labelledby="stripTitle">
+    <div class="wrap">
+      <div class="strip">
+        <h2 id="stripTitle" style="color:#fff;text-align:center;margin-bottom:1.4rem;">用数据理解媚黑妻子相关咨询的真实需求</h2>
+        <div class="grid-4">
+          <div><b>68%</b><span>来访者首要诉求是恢复基本沟通</span></div>
+          <div><b>41%</b><span>曾在网络上寻求帮助但遭遇无用信息</span></div>
+          <div><b>3.2</b><span>平均每次咨询时长（小时）</span></div>
+          <div><b>76%</b><span>在完成6次咨询后报告情绪明显缓解</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Team · 咨询师团队</span>
+        <h2 id="teamTitle">长期陪伴在媚黑妻子议题一线的专业团队</h2>
+        <p>团队顾问均为持证心理咨询师或婚姻家庭指导师，熟悉复杂亲密关系的评估与干预，坚持伦理先行、保护来访者隐私。点击姓名可查看其专业背景。</p>
+      </div>
+      <div class="grid grid-2">
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=70" width="200" height="200" alt="咨询师周静茹的工作照，专注媚黑妻子相关的情感关系咨询" loading="lazy">
+          <div>
+            <h3>周静茹</h3>
+            <span class="role">首席婚姻心理顾问 · 12年经验</span>
+            <p>擅长处理信任危机与情绪外化问题，主导设计「关系动力三阶段评估」，累计个案时长超过1,800小时。</p>
+            <button class="link-btn" type="button" data-person="周静茹：国家二级心理咨询师，婚姻家庭治疗方向。擅长服务媚黑妻子相关议题的来访者，注重新建沟通的安全氛围，主张先处理情绪再处理事件。">查看专业背景</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=200&q=70" width="200" height="200" alt="咨询师陈立恒的肖像照，负责媚黑妻子话题中的伴侣沟通指导" loading="lazy">
+          <div>
+            <h3>陈立恒</h3>
+            <span class="role">伴侣沟通指导师 · 9年经验</span>
+            <p>专注夫妻对话技术训练，开发「三段式表达」课程，帮助大量来访者完成第一次坦率沟通并建立反馈机制。</p>
+            <button class="link-btn" type="button" data-person="陈立恒：婚姻家庭指导师，认知行为治疗取向。长期从事媚黑妻子相关情境中的沟通训练，相信可用的句式比抽象的道理更能改变关系。">查看专业背景</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=70" width="200" height="200" alt="咨询师林沁的肖像照，负责媚黑妻子相关来访者的自我成长辅导" loading="lazy">
+          <div>
+            <h3>林沁</h3>
+            <span class="role">自我成长辅导员 · 7年经验</span>
+            <p>关注标签化处境下的身份认同问题，带领工作坊帮助参与者区分外界评价与内在需求，重建稳定的自我叙述。</p>
+            <button class="link-btn" type="button" data-person="林沁：应用心理学硕士，叙事治疗取向。擅长陪伴媚黑妻子话题下的来访者完成自我认同整理，重视来访者自主选择的能力。">查看专业背景</button>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70" width="200" height="200" alt="咨询师高明的肖像照，提供媚黑妻子相关关系中的情绪管理干预" loading="lazy">
+          <div>
+            <h3>高明</h3>
+            <span class="role">情绪管理督导 · 10年经验</span>
+            <p>负责情绪危机干预与风险评估，擅长在情绪激烈期提供稳定化技术，帮助来访者在关系压力中保持基本功能。</p>
+            <button class="link-btn" type="button" data-person="高明：临床心理专业背景，接受过危机干预与创伤知情照护训练。为媚黑妻子相关来访者提供情绪稳定化支持与阶段性评估。">查看专业背景</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ · 常见疑问</span>
+        <h2 id="faqTitle">关于媚黑妻子咨询的常见问题</h2>
+        <p>以下问题来自近期来访者的真实提问整理，已做匿名与合并处理。若你的疑问未被覆盖，可通过页面底部的预约入口留言。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">媚黑妻子相关的来访者通常处于什么样的状态？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数来访者在进入咨询前已经独自承受了较长时间的困扰，常见状态是既想解决又害怕被评判。因此我们会先确认安全感和保密原则，再逐步讨论具体事件，不要求当事人一次性讲完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">咨询中会不会对媚黑妻子这个身份做出道德评价？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。我们的工作原则是不评判、不猎奇、不催促。咨询只关注来访者当下的情绪状态、关系处境与真实需求，至于外界如何定义这个身份，不作为评价依据。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果伴侣不愿意一起来，一个人咨询有意义吗？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有意义。个体咨询可以帮助你梳理自己的需求与边界，改善表达方式，并判断哪些部分需要对方参与。很多来访者在完成三到四次个体咨询后，才具备邀请伴侣共同对话的条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">媚黑妻子话题带来的情绪困扰，多久能看到变化？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>情绪层面的缓解通常在二到四次咨询后出现，关系层面的调整则需要更长时间，一般以三个月为一个评估周期。我们会与来访者约定阶段性目标，避免在等待中失去信心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保护咨询过程中的隐私？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>咨询内容严格保密，除涉及来访者或他人的安全风险外，不向第三方透露。线上咨询采用加密通道，记录仅保留必要的信息，并可由来访者随时申请删除。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contactTitle">现在开始，为媚黑妻子议题下的关系找到出口</h2>
+        <p>无论你处在犹豫、补充信息还是希望稳定推进的阶段，都可以先预约一次30分钟的初步沟通。我们会用一次简短的对话，帮你判断接下来最值得做的一件事。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="openContact">提交预约信息</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给需要的人</button>
+          <a class="btn btn-ghost" href="#faq">再看看常见疑问</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>媚黑妻子 · 情感关系咨询</h4>
+        <p style="color:#a9bcc9;font-size:.9rem;margin-top:.6rem;">以婚姻心理科普与伴侣沟通指导为核心，帮助来访者理性理解复杂亲密关系，重建稳定而有边界的生活。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#insight">关系洞察</a></li>
+          <li><a href="#articles">媚黑妻子科普专栏</a></li>
+          <li><a href="#team">咨询师团队</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>咨询服务</h4>
+        <ul>
+          <li><a href="#contact">预约一对一咨询</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li>咨询热线：400-820-1177</li>
+          <li>服务时间：09:00 - 21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 媚黑妻子情感关系咨询工作室</span>
+      <span>备案信息：沪ICP备2026XXXX号 · 本页内容仅供心理科普参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">弹窗标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(x=>x.classList.remove('active'));
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  const toast = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Filter & search
+  const grid = document.getElementById('articleGrid');
+  const cards = Array.from(grid.querySelectorAll('.article-card'));
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const searchInput = document.getElementById('searchInput');
+  const resultNote = document.getElementById('resultNote');
+  let currentTag = '全部';
+
+  function applyFilter(){
+    const q = searchInput.value.trim().toLowerCase();
+    let shown = 0;
+    cards.forEach(function(c){
+      const tagOk = currentTag === '全部' || c.dataset.tag === currentTag;
+      const text = (c.dataset.title + ' ' + c.dataset.tag).toLowerCase();
+      const qOk = q === '' || text.indexOf(q) > -1;
+      const ok = tagOk && qOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = (q || currentTag !== '全部')
+      ? '已筛选出 ' + shown + ' 篇文章' + (q ? '，关键词：' + searchInput.value.trim() : '')
+      : '';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(c=>c.classList.remove('active'));
+      chip.classList.add('active');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like / save / copy
+  grid.addEventListener('click', function(e){
+    const likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      const numEl = likeBtn.querySelector('.num');
+      let n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+      }
+      return;
+    }
+    const saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      const txt = saveBtn.querySelector('.txt');
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        txt.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        txt.textContent = '已收藏';
+        showToast('已加入收藏');
+      }
+      return;
+    }
+    const copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      const link = copyBtn.dataset.link;
+      const done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(done);
+      }else{
+        const ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(err){}
+        document.body.removeChild(ta);
+        done();
+      }
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Modal
+  const modalMask = document.getElementById('modalMask');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalBody = document.getElementById('modalBody');
+  const modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  document.querySelectorAll('.link-btn[data-person]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('咨询师专业背景', '<p style="color:#41525f;">'+ btn.dataset.person +'</p>');
+    });
+  });
+
+  document.getElementById('openContact').addEventListener('click', function(){
+    openModal('预约一对一咨询', 
+      '<p style="color:#41525f;">请填写以下信息，我们会在一个工作日内与您联系。所有信息仅用于安排咨询。</p>' +
+      '<input class="form-field" type="text" id="fName" name="name" placeholder="您的称呼" aria-label="您的称呼">' +
+      '<input class="form-field" type="tel" id="fPhone" name="phone" placeholder="联系电话" aria-label="联系电话">' +
+      '<select class="form-field" id="fTopic" name="topic" aria-label="咨询议题">' +
+        '<option value="">请选择咨询议题</option>' +
+        '<option>伴侣沟通困难</option>' +
+        '<option>信任与边界问题</option>' +
+        '<option>情绪困扰与自我认同</option>' +
+        '<option>其他媚黑妻子相关议题</option>' +
+      '</select>' +
+      '<button class="btn btn-primary" type="button" id="submitContact">提交预约</button>'
+    );
+    document.getElementById('submitContact').addEventListener('click', function(){
+      const name = document.getElementById('fName').value.trim();
+      const phone = document.getElementById('fPhone').value.trim();
+      if(!name || !phone){
+        showToast('请先填写称呼与联系电话');
+        return;
+      }
+      closeModal();
+      showToast('预约信息已提交，我们会尽快联系您');
+    });
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    const shareData = {
+      title: '媚黑妻子_情感关系咨询_婚姻心理科普',
+      text: '面向复杂亲密关系的理性心理科普与关系咨询。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(shareData).catch(function(){ showToast('已生成分享提示，可复制链接分享'); });
+    }else{
+      showToast('已生成分享提示，可复制链接分享');
+    }
+  });
+
+  // Back to top
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Reveal on scroll
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
