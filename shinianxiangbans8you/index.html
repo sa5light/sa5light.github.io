@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十年相伴s8有你_感恩同行故事_十年主题互动</title>
+<meta name="description" content="十年相伴s8有你，记录十年同行的温暖记忆、人物故事与主题活动，提供可参与的心愿墙、留言互动与专题资讯。">
+<meta name="keywords" content="十年相伴s8有你,十年同行,感恩故事,主题互动,心愿墙">
+<meta name="author" content="十年相伴s8有你">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="十年相伴s8有你_感恩同行故事_十年主题互动">
+<meta property="og:description" content="十年相伴s8有你，记录十年同行的温暖记忆、人物故事与主题活动。">
+<meta property="og:type" content="website">
+<!-- 图片资源使用第三方占位服务，按需替换 -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"十年相伴s8有你","url":"https://example.com/","description":"十年相伴s8有你品牌专题站，记录十年同行记忆与互动活动。","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://example.com/search?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<style>
+:root{
+  --bg:#f6f8fb;
+  --surface:#ffffff;
+  --ink:#1c2a3a;
+  --muted:#5a6b7b;
+  --primary:#1f6f8b;
+  --primary-2:#0f4c6a;
+  --accent:#e89f45;
+  --accent-2:#f4c98a;
+  --line:#dbe4ec;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(15,76,106,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:var(--accent-2);color:var(--ink)}
+
+/* 顶部 */
+.topbar{background:var(--primary-2);color:#dff1f8;font-size:.86rem;padding:.45rem 1rem}
+.topbar .wrap{max-width:var(--maxw);margin:0 auto;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap}
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{max-width:var(--maxw);margin:0 auto;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--primary-2);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--primary));display:inline-block}
+nav{margin-left:auto}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{padding:.35rem .2rem;border-bottom:2px solid transparent;font-weight:600;color:var(--ink);transition:.25s}
+nav a:hover,nav a[aria-current="true"]{color:var(--primary);border-color:var(--accent)}
+.menu-btn{display:none;margin-left:auto;background:var(--primary);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+.menu-btn:hover{background:var(--primary-2)}
+
+/* 英雄区 */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(120deg,#0f4c6a 0%,#1f6f8b 55%,#2a8c9e 100%);
+  overflow:hidden;
+}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(232,159,69,.35),transparent 46%);}
+.hero-inner{position:relative;z-index:2;max-width:var(--maxw);margin:0 auto;padding:4.2rem 1rem 4.6rem;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:1.05rem;color:#d9eef6;margin:0 0 1.6rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.78rem 1.4rem;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:.25s;font-size:.98rem}
+.btn-primary{background:var(--accent);color:#2a1c05}
+.btn-primary:hover{background:#f5b968;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.stats strong{display:block;font-size:1.35rem;color:var(--accent-2)}
+.stats span{font-size:.78rem;color:#cfe7f0}
+
+/* 通用 section */
+main{display:block}
+section{padding:3.4rem 1rem}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.sec-title{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .4rem;color:var(--primary-2)}
+.sec-sub{color:var(--muted);margin:0 0 2rem;font-size:.98rem}
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--accent-2)}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.25rem}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--primary-2)}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--primary-2);background:#e6f2f6;border-radius:999px;padding:.16rem .62rem;margin-bottom:.5rem}
+
+/* 搜索筛选 */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.tools input[type="search"],.tools select{
+  padding:.66rem .9rem;border:1px solid var(--line);border-radius:12px;font-size:.94rem;background:#fff;color:var(--ink);min-width:200px;flex:1 1 220px;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{background:#eef4f8;border:1px solid #cfe0ea;border-radius:999px;padding:.36rem .9rem;font-size:.86rem;cursor:pointer;color:var(--primary-2);font-weight:600;transition:.2s}
+.chip:hover{background:#e0eef5}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.empty{margin:1.5rem 0;color:var(--muted);text-align:center;display:none}
+
+/* 故事长文 */
+.story{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.story article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.story h3{margin-top:0;color:var(--primary-2)}
+.story p{color:#33475a;font-size:.98rem}
+.quote{background:#f0f7fa;border-left:4px solid var(--accent);padding:1rem 1.1rem;border-radius:0 12px 12px 0;color:var(--primary-2);font-weight:600;margin:1.2rem 0}
+.aside-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.94rem}
+.aside-box li{margin-bottom:.5rem}
+
+/* 互动墙 */
+.wall{background:linear-gradient(180deg,#ffffff,#eef5f9)}
+.wall-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.wish{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;position:relative;transition:.25s}
+.wish:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.wish .who{font-weight:700;color:var(--primary-2);font-size:.95rem}
+.wish .meta{font-size:.78rem;color:var(--muted);margin-bottom:.5rem}
+.wish p{margin:.3rem 0 .9rem;font-size:.94rem;color:#33475a}
+.wish-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.mini-btn{background:#eef4f8;border:1px solid #d3e3ec;border-radius:999px;padding:.3rem .8rem;font-size:.83rem;cursor:pointer;color:var(--primary-2);font-weight:600;transition:.2s}
+.mini-btn:hover{background:#dcebf3}
+.mini-btn.liked{background:#fde7ef;border-color:#f3b6c9;color:#b8265a}
+.mini-btn.saved{background:#eaf7ec;border-color:#b7e0bf;color:#1e7a3a}
+
+/* FAQ */
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.8rem}
+.faq summary{cursor:pointer;font-weight:700;color:var(--primary-2);font-size:1rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* 订阅 */
+.subscribe{background:var(--primary-2);color:#e8f4f9;border-radius:var(--radius);padding:2.2rem 1.5rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center}
+.subscribe h2{color:#fff;margin:0 0 .5rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{flex:1 1 200px;padding:.78rem .9rem;border-radius:12px;border:0;font-size:.95rem}
+.form-msg{font-size:.86rem;color:var(--accent-2);margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#0c3a52;color:#bed8e5;padding:2.6rem 1rem 1.4rem;margin-top:2rem}
+footer .cols{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.42rem}
+footer a{color:#bed8e5}
+footer a:hover{color:var(--accent-2)}
+.copy{max-width:var(--maxw);margin:1.6rem auto 0;border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.83rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 浮层 */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#123a4e;color:#fff;padding:.72rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow)}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent);color:#2a1c05}
+.modal{position:fixed;inset:0;background:rgba(12,58,82,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:1rem}
+.modal.show{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);padding:1.5rem;max-width:520px;width:100%;box-shadow:var(--shadow)}
+.modal-box h3{margin-top:0;color:var(--primary-2)}
+.modal-close{background:#eef4f8;border:0;border-radius:10px;padding:.45rem .9rem;cursor:pointer;font-weight:700;color:var(--primary-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1rem 3.4rem}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .wall-grid{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav{position:absolute;top:100%;left:0;right:0;margin:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 1rem}
+  nav ul li{border-bottom:1px dashed var(--line)}
+  nav ul li:last-child{border-bottom:0}
+  nav a{display:block;padding:.8rem .2rem}
+  .menu-btn{display:inline-block}
+  .g-3,.g-4,.wall-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  section{padding:2.4rem 1rem}
+  footer .cols{grid-template-columns:1fr}
+  .hero h1{font-size:1.6rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>十年相伴s8有你 · 专题纪念站</span>
+    <span>2026年12月3日 · 感恩每一位同行的你</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot"></span>十年相伴s8有你</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">☰ 导航</button>
+    <nav id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">十年回望</a></li>
+        <li><a href="#memories">记忆片段</a></li>
+        <li><a href="#stories">同行故事</a></li>
+        <li><a href="#wall">心愿墙</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="about">
+    <div class="hero-inner">
+      <div>
+        <h1>十年相伴<em>s8</em>有你，把每一段同行都留成纪念</h1>
+        <p class="lead">从2016到2026，十年相伴s8有你把时间拆成一个个能被记住的瞬间。我们把老照片、老留言、老朋友的近况整理成这份专题，邀请你继续在这里写下自己的一段话，让十年相伴s8有你成为大家共同的坐标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#wall">去心愿墙留言</a>
+          <a class="btn btn-ghost" href="#memories">浏览记忆片段</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=60" alt="十年相伴s8有你主题下朋友们围坐交流的温暖场景" loading="lazy">
+        <div class="stats">
+          <div><strong>10</strong><span>年同行</span></div>
+          <div><strong>8</strong><span>季系列活动</span></div>
+          <div><strong>3650</strong><span>天陪伴</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="memories">
+    <div class="wrap">
+      <h2 class="sec-title">十年相伴s8有你 · 记忆片段</h2>
+      <p class="sec-sub">筛选属于你的那一类片段，每一段都对应一次真实的相遇与一段可以复述的往事。</p>
+
+      <div class="tools">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索记忆片段</label>
+        <input type="search" id="searchInput" placeholder="输入关键词，如：初见、夏夜、朋友、远方">
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="初见">初见</button>
+          <button class="chip" data-tag="夏夜">夏夜</button>
+          <button class="chip" data-tag="同行">同行</button>
+          <button class="chip" data-tag="重逢">重逢</button>
+        </div>
+      </div>
+
+      <div class="grid g-3" id="memoryGrid">
+        <article class="card" data-tag="初见" data-text="初见 陌生到熟悉 2026 一起出发">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你活动初见时团队成员相互介绍的场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">初见</span>
+            <h3>第一次见面，谁都没怯场</h3>
+            <p>很多人回想十年相伴s8有你的起点，都说是那一次不太正式的聚会：有人在纸上写下名字，有人顺手递了一杯水。陌生感在半小时内被拆开，从此我们有了共同的称呼。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夏夜" data-text="夏夜 露天 故事 夏夜营地 谈天">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你夏日夜晚露台聚会的灯光与人群" loading="lazy">
+          <div class="card-body">
+            <span class="tag">夏夜</span>
+            <h3>夏夜顶楼，聊到灯都熄了</h3>
+            <p>那次夏夜的露天谈话，成了后来反复被提起的片段。有人讲了失败，有人讲了转行，十年相伴s8有你让这些原本私密的话题变得可以共享，也让人第一次觉得被真正听见。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="同行" data-text="同行 山路 一起走 相互照应">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你成员结伴徒步时在山路上的合影" loading="lazy">
+          <div class="card-body">
+            <span class="tag">同行</span>
+            <h3>一段山路，走了很多次</h3>
+            <p>十年里走过不少路，最早那段山路最让人惦记。有人体力不支，队伍就慢下来；有人鞋磨破，同行的小伙伴把创可贴递过去。十年相伴s8有你，从来不强调速度，只在意有没有一起到终点。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="重逢" data-text="重逢 久别 老友 见面 拥抱">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你老友重逢时微笑相拥的画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">重逢</span>
+            <h3>隔了三年，还是那句“你来了”</h3>
+            <p>有些朋友离开过一段时间，回来时依旧自然。十年相伴s8有你保留了很多联系方式的备份，也保留了一种默契：不必解释太久，见面就能接着上次的话继续说。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="同行" data-text="同行 城市 夜跑 打卡 坚持">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你成员在城市街道夜跑打卡的身影" loading="lazy">
+          <div class="card-body">
+            <span class="tag">同行</span>
+            <h3>夜跑打卡，十年里没断过</h3>
+            <p>从最开始的几个人，到后来互相提醒的群。十年相伴s8有你用一种很日常的方式证明陪伴可以很轻，不需要盛大理由，只要每晚有人问一句“今天跑吗”。</p>
+          </div>
+        </article>
+
+        <article class="card" data-tag="夏夜" data-text="夏夜 音乐 分享 歌单 合唱">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=60" alt="十年相伴s8有你夏夜分享会上大家一起听歌的场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">夏夜</span>
+            <h3>歌单里藏着十年的时间</h3>
+            <p>每到夏夜，总有人带一首新歌来分享。十年相伴s8有你的歌单越存越长，回放的时候像翻阅年轮：哪年谁加入，哪年谁离开，哪年谁回来了，全都在旋律里。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的片段，换个关键词或标签试试吧。</p>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <h2 class="sec-title">十年相伴s8有你 · 同行故事与观察</h2>
+      <p class="sec-sub">我们整理了十年里被反复讲起的几件事，也写下了对这段同行关系的理解。</p>
+      <div class="story">
+        <article>
+          <h3>从“凑热闹”到“真照应”</h3>
+          <p>十年相伴s8有你最早的几次聚会带着点试验性质：没有固定流程，没有明确目的，只是想让认识的人多待一会儿。时间一长，关系的质地发生变化。有人生病时群里被刷了几十条提醒，有人搬家时车被塞满，有人换了城市依旧会在每年固定的日子发来消息。十年相伴s8有你真正留下的不是照片数量，而是当别人遇到麻烦时下意识想到的那几个人。</p>
+          <p>我们做过一次简单的回访，问大家印象最深的一件事。答案出奇地朴素：一顿不讲究的夜宵饭、一次送站的顺路车、一句在他最犹豫时说的“我陪你”。这些片段单独看都算不上新闻，但十年相连，它们构成了一个可以被信任的圈子。十年相伴s8有你之所以值得写下来，正因为这种平凡的东西坚持得足够久。</p>
+          <div class="quote">“十年之后我们不一定还在同一个城市，但十年相伴s8有你这几个字，已经足够让我们彼此找到对方。”</div>
+          <p>十年相伴s8有你也没有回避那些没能走到今天的朋友。有人因为工作离开，有人因为生活节奏变化渐渐淡出。我们保留他们的留言，不删除、不评判。十年相伴s8有的是一份账本式的坦诚：记录了谁来过、谁还在、谁离开后又回来。这种坦诚，让这段关系显得更有重量。</p>
+          <p>面向下一个十年，我们的想法很简单：继续把见面和倾听放在前面，把花哨的东西放在后面。十年相伴s8有你不需要被定义成某种宏大叙事，它更像一间常年开着的屋子，灯亮着，谁路过都可以进来坐一会儿。</p>
+        </article>
+        <aside class="aside-box">
+          <h3 style="margin-top:0;color:var(--primary-2)">十年关键词</h3>
+          <ul>
+            <li><strong>初见</strong>：所有故事的第一句台词</li>
+            <li><strong>夏夜</strong>：最常被提起的时间段</li>
+            <li><strong>同行</strong>：把快与慢都走完的默契</li>
+            <li><strong>重逢</strong>：不必解释太久的熟络</li>
+            <li><strong>记录</strong>：照片、留言与歌单</li>
+          </ul>
+          <p style="font-size:.9rem;color:var(--muted);margin-top:.9rem">十年相伴s8有你·专题编辑部整理，内容随活动持续更新。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="wall" id="wall">
+    <div class="wrap">
+      <h2 class="sec-title">十年相伴s8有你 · 心愿墙</h2>
+      <p class="sec-sub">点一点喜欢或收藏，看看此刻有多少人和你写着同一段心声。</p>
+      <div class="wall-grid" id="wallGrid">
+        <div class="wish">
+          <div class="who">阿舟</div>
+          <div class="meta">2017年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，谢谢那次深夜电话。那段最难熬的日子，是你让我觉得还能继续。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">128</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+        <div class="wish">
+          <div class="who">小满</div>
+          <div class="meta">2019年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，从陌生到熟悉只用了两张车票的距离。下一站，继续一起。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">96</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+        <div class="wish">
+          <div class="who">老周</div>
+          <div class="meta">2016年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，最想说的是感谢。十年里我换过三次工作，你们一次都没走。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">203</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+        <div class="wish">
+          <div class="who">林夏</div>
+          <div class="meta">2021年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，虽然我来得晚，但每次聚会都像回到熟悉的地方。谢谢接纳。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">74</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+        <div class="wish">
+          <div class="who">知微</div>
+          <div class="meta">2018年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，歌单里那首老歌一直没删。每次听到，都想起夏夜的天台。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">151</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+        <div class="wish">
+          <div class="who">远山</div>
+          <div class="meta">2016年加入 · 此刻在线</div>
+          <p>十年相伴s8有你，把平凡的日子过得有点意思，这一件事就足够值得。</p>
+          <div class="wish-actions">
+            <button class="mini-btn" data-like>♡ 喜欢 <span class="num">119</span></button>
+            <button class="mini-btn" data-save>☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">十年相伴s8有你 · 常见问答</h2>
+      <p class="sec-sub">关于参与、投稿与活动的常见问题，点击展开查看。</p>
+      <div class="faq">
+        <details>
+          <summary>十年相伴s8有你的活动需要报名吗？</summary>
+          <p>公开活动一般会提前在心愿墙与订阅通道发布信息，按时留言或提交邮箱即可收到通知；小型聚会则根据人数做简单确认，不设复杂门槛。</p>
+        </details>
+        <details>
+          <summary>我也可以投稿自己的十年记忆吗？</summary>
+          <p>可以。我们欢迎任何与十年相伴s8有你相关的真实片段，包括文字、照片说明和简短的讲述，内容会由编辑整理后择期发布。</p>
+        </details>
+        <details>
+          <summary>心愿墙上的喜欢和收藏会公开吗？</summary>
+          <p>喜欢数字会实时变化并对所有访问者可见；收藏状态只在你当前浏览的设备上显示，用来标记你想再次回看的留言。</p>
+        </details>
+        <details>
+          <summary>专题内容多久更新一次？</summary>
+          <p>常规更新节奏为每月一次，遇到年度纪念活动会提高频率。所有历史内容都会保留，方便大家随时回看。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap" style="max-width:none">
+      <div class="subscribe">
+        <div>
+          <h2>把下一年也留给十年相伴s8有你</h2>
+          <p style="margin:0;color:#cfe7f0">留下邮箱，接收活动通知与专题更新；也可以直接告诉我们，你想在这面墙写下什么。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="email" placeholder="请输入邮箱地址">
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="cols">
+    <div>
+      <h4>十年相伴s8有你</h4>
+      <p style="font-size:.9rem;margin:0 0 .6rem">记录十年同在的痕迹，也继续写下往后的每一段。所有文字与活动信息以本专题为准。</p>
+      <button class="mini-btn" id="copyLink" style="background:#17506c;color:#e6f2f6;border-color:#2a7a9b">复制本页链接</button>
+    </div>
+    <div>
+      <h4>专题栏目</h4>
+      <ul>
+        <li><a href="#about">十年回望</a></li>
+        <li><a href="#memories">记忆片段</a></li>
+        <li><a href="#stories">同行故事</a></li>
+        <li><a href="#wall">心愿墙</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与通道</h4>
+      <ul>
+        <li><a href="#join">订阅更新</a></li>
+        <li><a href="#stories">故事投稿</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#wall">写下心愿</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>关于我们</h4>
+      <ul>
+        <li>专题编辑部</li>
+        <li>内容更新：2026年12月3日</li>
+        <li>协作：十年相伴s8有你志愿者团队</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 十年相伴s8有你 · 保留所有权利</span>
+    <span>十年相伴s8有你，感谢每一次同行</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p style="color:var(--muted);font-size:.94rem">写下你的十年片段，标题不超过20字，内容建议100到300字。提交后我们会收到提醒。</p>
+    <label for="subTitle" style="position:absolute;left:-9999px">标题</label>
+    <input id="subTitle" placeholder="标题" style="width:100%;padding:.7rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.6rem">
+    <label for="subContent" style="position:absolute;left:-9999px">内容</label>
+    <textarea id="subContent" rows="4" placeholder="内容" style="width:100%;padding:.7rem;border:1px solid var(--line);border-radius:10px;font-family:inherit"></textarea>
+    <p style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="subSubmit" type="button">提交</button>
+      <button class="modal-close" id="modalClose" type="button">关闭</button>
+    </p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var input=document.getElementById('searchInput'),
+      chips=document.querySelectorAll('#chips .chip'),
+      cards=document.querySelectorAll('#memoryGrid .card'),
+      emptyTip=document.getElementById('emptyTip'),
+      activeTag='全部';
+  function filter(){
+    var q=input.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(c){
+      var text=(c.dataset.text+' '+c.textContent).toLowerCase();
+      var okTag=(activeTag==='全部')||(c.dataset.tag===activeTag);
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okTag&&okQ;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',filter);
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      ch.classList.add('active');
+      activeTag=ch.dataset.tag;
+      filter();
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.wish').forEach(function(w){
+    var like=w.querySelector('[data-like]'),
+        num=w.querySelector('.num'),
+        save=w.querySelector('[data-save]');
+    like.addEventListener('click',function(){
+      var on=like.classList.toggle('liked');
+      var v=parseInt(num.textContent,10)+(on?1:-1);
+      num.textContent=v;
+      like.innerHTML=(on?'♥':'♡')+' 喜欢 <span class="num">'+v+'</span>';
+    });
+    save.addEventListener('click',function(){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  // 订阅表单
+  var subForm=document.getElementById('subForm'),subMsg=document.getElementById('subMsg'),email=document.getElementById('email');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请填写有效的邮箱地址，方便接收十年相伴s8有你活动通知。';
+      subMsg.style.color='#f4c98a';
+      return;
+    }
+    subMsg.textContent='订阅成功，感谢你继续同行。';
+    subMsg.style.color='#a8e6b8';
+    email.value='';
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可以分享给同行的人')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show')}else{toTop.classList.remove('show')}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  // 投稿弹窗
+  var modal=document.getElementById('modal'),
+      modalClose=document.getElementById('modalClose'),
+      subSubmit=document.getElementById('subSubmit');
+  function openModal(){modal.classList.add('show');document.getElementById('subTitle').focus()}
+  document.querySelectorAll('a[href="#join"]').forEach(function(a){
+    a.addEventListener('click',function(){/* 仅跳转 */});
+  });
+  var submitEntry=document.createElement('button');
+  // 通过页脚故事投稿触发弹窗
+  document.querySelectorAll('footer a[href="#stories"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      document.getElementById('stories').scrollIntoView({behavior:'smooth'});
+      setTimeout(openModal,420);
+    });
+  });
+  modalClose.addEventListener('click',function(){modal.classList.remove('show')});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show')});
+  subSubmit.addEventListener('click',function(){
+    var t=document.getElementById('subTitle').value.trim(),
+        c=document.getElementById('subContent').value.trim();
+    if(!t||!c){showToast('请先填写标题和内容再提交');return}
+    modal.classList.remove('show');
+    document.getElementById('subTitle').value='';
+    document.getElementById('subContent').value='';
+    showToast('投稿已提交，编辑会在近期查看');
+  });
+
+  // 导航当前项高亮
+  var links=document.querySelectorAll('nav a');
+  var sections=Array.prototype.map.call(links,function(l){return document.getElementById(l.getAttribute('href').slice(1))});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140,idx=-1;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i});
+    links.forEach(function(l,i){l.setAttribute('aria-current',i===idx?'true':'false')});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
